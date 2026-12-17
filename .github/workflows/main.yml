@@ -50,8 +50,9 @@ jobs:
 
       - name: Commit & Push Changes
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
+          # Use account identity so auto-commits count on the contribution graph
+          git config user.name "Ali-salman04"
+          git config user.email "hafiz.ali.salman@outlook.com"
           git add -A profile-3d-contrib/ assets README.md scripts/state.json
           if git diff --cached --quiet; then
             echo "No changes to commit"
